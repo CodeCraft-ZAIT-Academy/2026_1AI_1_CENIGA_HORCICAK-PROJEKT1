@@ -8,6 +8,7 @@
         Title="MainWindow" Height="450" Width="800">
     <Grid>
         <CheckBox Content="CheckBox" HorizontalAlignment="Left" Margin="290,182,0,0" VerticalAlignment="Top"/>
+        <Label Content="R" HorizontalAlignment="Center" VerticalAlignment="Center" Width="426"/>
 
     </Grid>
 </Window>
