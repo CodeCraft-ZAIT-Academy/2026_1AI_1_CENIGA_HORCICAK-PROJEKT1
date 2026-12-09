@@ -34,22 +34,25 @@ namespace Swipe_Application
         }
         void ZobrazProfil()
         {
-            TxtPocetMatchov.Text = "Matches: " + zoznammatchov.Count.ToString();
-            if (index >= profily.Count)
-            {
-                TxtMeno.Text = "Koniec profilov";
-                TxtVek.Text = "";
-                TxtBio.Text = "Prešiel si všetky profily.";
-                return;
-            }
+            
+            
+                TxtPocetMatchov.Text = "Matches: " + zoznammatchov.Count.ToString();
+                if (index >= profily.Count)
+                {
+                    TxtMeno.Text = "Koniec profilov";
+                    TxtVek.Text = "";
+                    TxtBio.Text = "Prešiel si všetky profily.";
+                    ImgFotka.Source = null;
+                    return;
+                }
 
-            osoby aktualny = profily[index];
+                osoby aktualny = profily[index];
 
-
-
-            TxtMeno.Text = aktualny.meno;
-            TxtVek.Text = aktualny.vek.ToString() + " rokov";
-            TxtBio.Text = aktualny.bio;
+                TxtMeno.Text = aktualny.meno;
+                TxtVek.Text = aktualny.vek.ToString() + " rokov";
+                TxtBio.Text = aktualny.bio;
+                ImgFotka.Source = aktualny.image;
+            
         }
 
         private void BtnLike_Click(object sender, RoutedEventArgs e)
@@ -59,6 +62,7 @@ namespace Swipe_Application
             if (sanca.Next(0, 100) < 50)
             {
                 zoznammatchov.Add(profily[index]);
+                MessageBox.Show("Máte nový match s " + profily[index].meno + "!", "Match!", MessageBoxButton.OK, MessageBoxImage.Information);
             }
 
             index++;
@@ -70,6 +74,7 @@ namespace Swipe_Application
             if (index >= profily.Count)
             {
                 return;
+                
             }
 
             index++;

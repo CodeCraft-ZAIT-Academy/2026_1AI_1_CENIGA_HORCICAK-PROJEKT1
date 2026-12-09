@@ -34,7 +34,7 @@
 
                 <Image x:Name="ImgFotka"
                    Grid.Row="0"
-                   Stretch="UniformToFill"/>
+                   Stretch="Uniform"/>
 
                 <StackPanel Grid.Row="1" Margin="0,12,0,0">
                     <StackPanel Orientation="Horizontal">
@@ -72,23 +72,23 @@
                 Content="NOPE"
                 FontSize="16"
                 FontWeight="Bold"
-                Margin="5"
+                Margin="5,5,133,5"
                 Background="#3A1F24"
                 Foreground="#FF5C77"
                 BorderBrush="#FF5C77"
-                BorderThickness="2" Click="BtnNope_Click"/>
+                BorderThickness="2" Click="BtnNope_Click" Grid.ColumnSpan="2"/>
 
 
             <Button x:Name="BtnLike"
-                Grid.Column="2"
+                Grid.Column="1"
                 Content="LIKE"
                 FontSize="16"
                 FontWeight="Bold"
-                Margin="5"
+                Margin="128,5,5,5"
                 Background="#1E362A"
                 Foreground="#4CE096"
                 BorderBrush="#4CE096"
-                BorderThickness="2" Click="BtnLike_Click"/>
+                BorderThickness="2" Click="BtnLike_Click" Grid.ColumnSpan="2"/>
         </Grid>
 
         <Border x:Name="PanelMatch"
