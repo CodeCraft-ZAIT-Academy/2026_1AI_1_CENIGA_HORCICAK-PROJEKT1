@@ -16,9 +16,64 @@ namespace Swipe_Application
     /// </summary>
     public partial class MainWindow : Window
     {
+        List<osoby> profily = new List<osoby>();
+        List<osoby> zoznammatchov = new List<osoby>();
+        Random sanca = new Random();
+        int index = 0;
         public MainWindow()
         {
             InitializeComponent();
+            for (int i = 0; i < 10; i++)
+            {
+                profily.Add(new osoby());
+            }
+
+
+
+            ZobrazProfil();
+        }
+        void ZobrazProfil()
+        {
+            TxtPocetMatchov.Text = "Matches: " + zoznammatchov.Count.ToString();
+            if (index >= profily.Count)
+            {
+                TxtMeno.Text = "Koniec profilov";
+                TxtVek.Text = "";
+                TxtBio.Text = "Prešiel si všetky profily.";
+                return;
+            }
+
+            osoby aktualny = profily[index];
+
+
+
+            TxtMeno.Text = aktualny.meno;
+            TxtVek.Text = aktualny.vek.ToString() + " rokov";
+            TxtBio.Text = aktualny.bio;
+        }
+
+        private void BtnLike_Click(object sender, RoutedEventArgs e)
+        {
+            if (index >= profily.Count) return;
+
+            if (sanca.Next(0, 100) < 50)
+            {
+                zoznammatchov.Add(profily[index]);
+            }
+
+            index++;
+            ZobrazProfil();
+        }
+
+        private void BtnNope_Click(object sender, RoutedEventArgs e)
+        {
+            if (index >= profily.Count)
+            {
+                return;
+            }
+
+            index++;
+            ZobrazProfil();
         }
     }
 }

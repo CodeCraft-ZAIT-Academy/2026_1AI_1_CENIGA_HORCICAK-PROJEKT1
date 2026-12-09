@@ -6,9 +6,123 @@
         xmlns:local="clr-namespace:Swipe_Application"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid>
-        <CheckBox Content="CheckBox" HorizontalAlignment="Left" Margin="290,182,0,0" VerticalAlignment="Top"/>
-        <Label Content="R" HorizontalAlignment="Center" VerticalAlignment="Center" Width="426"/>
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="40"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="85"/>
+        </Grid.RowDefinitions>
 
+        <TextBlock x:Name="TxtPocetMatchov"
+               Grid.Row="0"
+               Text="Matches: 0"
+               Foreground="White"
+               FontSize="16"
+               FontWeight="Bold"
+               HorizontalAlignment="Right"
+               VerticalAlignment="Center"/>
+
+        <Border Grid.Row="1"
+            Background="#242424"
+            CornerRadius="12"
+            Padding="12">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <Image x:Name="ImgFotka"
+                   Grid.Row="0"
+                   Stretch="UniformToFill"/>
+
+                <StackPanel Grid.Row="1" Margin="0,12,0,0">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock x:Name="TxtMeno"
+                               Text="Meno"
+                               Foreground="White"
+                               FontSize="24"
+                               FontWeight="Bold"/>
+                        <TextBlock x:Name="TxtVek"
+                               Text="Vek"
+                               Foreground="#CCCCCC"
+                               FontSize="22"
+                               Margin="10,2,0,0"/>
+                    </StackPanel>
+
+                    <TextBlock x:Name="TxtBio"
+                           Text="Bio"
+                           Foreground="#BBBBBB"
+                           FontSize="14"
+                           TextWrapping="Wrap"
+                           Margin="0,6,0,0"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="2" Margin="0,12,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Button x:Name="BtnNope"
+                Grid.Column="0"
+                Content="NOPE"
+                FontSize="16"
+                FontWeight="Bold"
+                Margin="5"
+                Background="#3A1F24"
+                Foreground="#FF5C77"
+                BorderBrush="#FF5C77"
+                BorderThickness="2" Click="BtnNope_Click"/>
+
+
+            <Button x:Name="BtnLike"
+                Grid.Column="2"
+                Content="LIKE"
+                FontSize="16"
+                FontWeight="Bold"
+                Margin="5"
+                Background="#1E362A"
+                Foreground="#4CE096"
+                BorderBrush="#4CE096"
+                BorderThickness="2" Click="BtnLike_Click"/>
+        </Grid>
+
+        <Border x:Name="PanelMatch"
+            Grid.RowSpan="3"
+            Background="#E6101010"
+            CornerRadius="12"
+            Padding="20"
+            Visibility="Collapsed">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <TextBlock x:Name="TxtMatchNadpis"
+                       Text="MATCH!"
+                       Foreground="#4CE096"
+                       FontSize="32"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"/>
+
+                <TextBlock x:Name="TxtneMatchNadpis"
+                       Text="NO MATCH!"
+                       Foreground="#FF5C77"
+                       FontSize="32"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"
+                       Visibility="Collapsed"/>
+
+                <TextBlock x:Name="TxtMatchInfo"
+                       Text=""
+                       Foreground="White"
+                       FontSize="16"
+                       TextWrapping="Wrap"
+                       TextAlignment="Center"
+                       Margin="0,15,0,20"/>
+
+            </StackPanel>
+        </Border>
     </Grid>
+
 </Window>
