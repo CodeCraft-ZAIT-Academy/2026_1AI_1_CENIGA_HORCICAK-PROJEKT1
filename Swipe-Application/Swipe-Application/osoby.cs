@@ -20,7 +20,7 @@ namespace Swipe_Application
 
         public osoby()
         {
-            int i = random.Next(5);   // jedno číslo pre meno aj fotku
+            int i = random.Next(5);  
             vek = random.Next(18, 50);
 
             if (random.Next(2) == 0)
