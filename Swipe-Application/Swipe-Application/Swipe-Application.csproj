@@ -9,4 +9,50 @@
     <UseWPF>true</UseWPF>
   </PropertyGroup>
 
+  <ItemGroup>
+    <None Remove="fotky-osoby\muz1.jpg" />
+    <None Remove="fotky-osoby\muz2.jpg" />
+    <None Remove="fotky-osoby\muz3.jpg" />
+    <None Remove="fotky-osoby\muz4.jpg" />
+    <None Remove="fotky-osoby\muz5.jpg" />
+    <None Remove="fotky-osoby\zena1.jpg" />
+    <None Remove="fotky-osoby\zena2.jpg" />
+    <None Remove="fotky-osoby\zena3.jpg" />
+    <None Remove="fotky-osoby\zena4.jpg" />
+    <None Remove="fotky-osoby\zena5.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="fotky-osoby\muz1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="fotky-osoby\muz2.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="fotky-osoby\muz3.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="fotky-osoby\muz4.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="fotky-osoby\muz5.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="fotky-osoby\zena1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="fotky-osoby\zena2.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="fotky-osoby\zena3.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="fotky-osoby\zena4.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="fotky-osoby\zena5.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+  </ItemGroup>
+
 </Project>

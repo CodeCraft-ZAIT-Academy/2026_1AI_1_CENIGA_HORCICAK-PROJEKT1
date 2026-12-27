@@ -28,6 +28,11 @@ namespace Swipe_Application
         }
         void ZobrazProfil()
         {
+<<<<<<< HEAD
+=======
+            
+            
+>>>>>>> 104906567a32051388b0be386d2b670b05c283b1
                 TxtPocetMatchov.Text = "Matches: " + zoznammatchov.Count.ToString();
                 if (index >= profily.Count)
                 {
@@ -37,12 +42,22 @@ namespace Swipe_Application
                     ImgFotka.Source = null;
                     return;
                 }
+<<<<<<< HEAD
                 osoby aktualny = profily[index];
 
+=======
+
+                osoby aktualny = profily[index];
+
+>>>>>>> 104906567a32051388b0be386d2b670b05c283b1
                 TxtMeno.Text = aktualny.meno;
                 TxtVek.Text = aktualny.vek.ToString() + " rokov";
                 TxtBio.Text = aktualny.bio;
                 ImgFotka.Source = aktualny.image;
+<<<<<<< HEAD
+=======
+            
+>>>>>>> 104906567a32051388b0be386d2b670b05c283b1
         }
         private void BtnLike_Click(object sender, RoutedEventArgs e)
         {
@@ -60,6 +75,7 @@ namespace Swipe_Application
             if (index >= profily.Count)
             {
                 return;
+                
             }
             index++;
             ZobrazProfil();
